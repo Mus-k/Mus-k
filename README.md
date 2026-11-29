@@ -1,10 +1,10 @@
-<h1 align="center">Hi 👋, I'm <strong>M. Farouk</strong></h1>
+<h1 align="center">Hi 👋, I'm <strong>Musa Farouk</strong></h1>
 
 - 🔭 I’m currently working on **AI App.**
 
 - 💬 Ask me about **AI**
 
-- 📫 How to reach me **kmusa4443@gmail.com**
+- 📫 How to reach me **kamaramusa56@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
